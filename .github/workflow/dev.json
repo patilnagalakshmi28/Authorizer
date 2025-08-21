@@ -1,0 +1,8 @@
+{
+    "COGNITO_CLIENT_ID": "",
+    "COGNITO_ISSUER_URL": "",
+    "PING_CLIENT_ID":"CORE-SR-CLIENT",
+    "PING_ISSUER_URL":"https://openam-informa-oneinforma-dev.id.forgerock.io:443/am/oauth2/alpha",
+    "PING_JWKS_URL":"https://openam-informa-oneinforma-dev.id.forgerock.io/am/oauth2/realms/root/realms/alpha/connect/jwk_uri",
+    "SCOPE_METHODS_MAPPING":{"ar:c:profiles": ["POST"],"ar:r:profiles": ["GET"] ,"ar:u:profiles":["PUT","PATCH"],"ar:d:profiles":["DELETE"],"ag:a:profiles":["POST"]}
+}
